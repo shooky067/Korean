@@ -1,6 +1,6 @@
 /* 품사 마스터 서비스 워커
  * 파일을 고친 뒤 휴대폰에 반영이 안 되면 아래 CACHE_VERSION 숫자를 올려 주세요. */
-var CACHE_VERSION = 'pm-v1.0.1';
+var CACHE_VERSION = 'pm-v1.0.2';
 var FONT_CSS = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css';
 var APP_FILES = [
   './', './index.html', './manifest.webmanifest',
